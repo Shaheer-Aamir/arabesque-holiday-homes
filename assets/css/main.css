@@ -17,7 +17,7 @@
   --background-color: #ffffff; /* Background color for the entire website, including individual sections */
   --default-color: #263a31; /* Default color used for the majority of the text content across the entire website */
   --heading-color: #103524; /* Color for headings, subheadings and title throughout the website */
-  --accent-color: #00285e; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --accent-color: #4e7e74; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
   --surface-color: #ffffff; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
   --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 }
@@ -48,7 +48,7 @@
 }
 
 .accent-background {
-  --background-color: #077f46;
+  --background-color: #020403;
   --default-color: #ffffff;
   --heading-color: #ffffff;
   --accent-color: #ffffff;
@@ -147,7 +147,7 @@ h6 {
 # Global Header
 --------------------------------------------------------------*/
 .header {
-  --background-color: #00285e;
+  --background-color: #020403;
   --default-color: #ffffff;
   --heading-color: #ffffff;
   color: var(--default-color);
@@ -162,7 +162,7 @@ h6 {
 }
 
 .header .logo img {
-  max-height: 50px;
+  max-height: 70px;
   margin-right: 8px;
 }
 
@@ -441,7 +441,7 @@ h6 {
 --------------------------------------------------------------*/
 .footer {
   color: var(--default-color);
-  background-color: #00285e;
+  background-color: #020403;
   font-size: 14px;
   padding-bottom: 50px;
   position: relative;
@@ -458,7 +458,7 @@ h6 {
 }
 
 .footer .footer-about .logo img {
-  max-height: 40px;
+  max-height: 70px;
   margin-right: 6px;
 }
 
